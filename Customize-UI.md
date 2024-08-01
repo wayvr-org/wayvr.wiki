@@ -102,6 +102,13 @@ Executes a command every `interval` seconds
     command: ["echo", "hello world" ]
     interval: 0.5
 ```
+By default, commands are not executed in a shell. You may explicitly call a shell as such:
+
+```yaml
+    source: Exec
+    command: [ "bash", "-c", "echo \"hello this is $USER\"" ]
+    interval: 0.5
+```
 #### Ipd Label
 
 Displays the current IPD in millimeters with 1 decimal precision
@@ -155,6 +162,13 @@ Executes a command.
 ```yaml
       - type: Exec
         command: [ "pactl", "set-sink-volume", "@DEFAULT_SINK@", "+5%" ]
+```
+
+By default, commands are not executed in a shell. You may explicitly call a shell as such:
+
+```yaml
+      - type: Exec
+        command: [ "bash", "-c", "echo \"hello this is $USER\"" ]
 ```
 
 #### Toast
