@@ -63,12 +63,13 @@ Elements are drawn in order of appearance, so make sure that your background `Pa
 
 ## Panel
 
-A colored rectangle.
+A colored rectangle, with optional rounded corners.
 
 Example:
 ```yaml
   - type: Panel
     rect: [0, 0, 400, 200]
+    corner_radius: 5
     bg_color: "#353535"
 ```
 
@@ -144,6 +145,7 @@ Example:
 ```yaml
   - type: Button
     rect: [327, 52, 46, 32]
+    corner_radius: 3
     font_size: 14
     fg_color: "#FFFFFF"
     bg_color: "#505050"
