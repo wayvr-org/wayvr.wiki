@@ -28,7 +28,9 @@ WlxOverlay-S uses one primary font for optimal resource usage. This font can be 
 echo 'primary_font: "JetBrains Mono:style=Bold"' > ~/.config/wlxoverlay/conf.d/font.yaml
 ```
 
-The setting takes the same pattern that `fc-match` uses. Do not include font size.
+The setting takes a fontconfig pattern. For help, see `man fonts-conf`, sections `FONT PROPERTIES` and `FONT NAMES`. 
+
+**Do not include font size.** Font size is instead set on the UI element.
 
 # Before you begin - Performance considerations
 
