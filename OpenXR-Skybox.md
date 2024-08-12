@@ -17,5 +17,5 @@ Criteria:
 # Disable the skybox
 
 ```bash
-use_skybox = false
+echo 'use_skybox = false' > ~/.config/wlxoverlay/conf.d/skybox.yaml
 ```
