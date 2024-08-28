@@ -4,7 +4,7 @@ Wlx-S will often show troubleshooting tips in the logs, so it's good to always c
 
 By default, Wlx-S logs into `/tmp/wlx.log`. 
 
-Another way is to run Wlx in the terminal with `--replace`. This will stop the Wlx process started by SteamVR and start a new one that can be monitored in the terminal.
+Another way is to run Wlx in the terminal with `--replace`. This will stop the Wlx process started by SteamVR/WiVRn and start a new one that can be monitored in the terminal.
 
 ## Troubleshooting segmentation faults (SIGSEGV)
 
