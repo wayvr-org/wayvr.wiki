@@ -56,13 +56,7 @@ Dependencies:
 ### Feature `osc`
 Enable this if you want XSO-compatible OSC parameters in VRChat
 
-The following parameters will be sent:
-```
-isOverlayOpen (bool)
-isKeyboardOpen (bool)
-isWristVisible (bool)
-openOverlayCount (int)
-```
+Supported parameters are explained here: [OSC Parameters](https://github.com/galister/wlx-overlay-s/wiki/OSC-Parameters)
 
 Dependencies: None
 
