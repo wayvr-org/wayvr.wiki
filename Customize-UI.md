@@ -20,7 +20,7 @@ wget https://github.com/galister/wlx-overlay-s/raw/main/src/res/settings.yaml
 
 Starting with releases *after* v0.6, alternate timezones preference was moved outside `watch.yaml` to its own separate file.
 
-Create `~/.config/wlxoverlay/timezones.yaml`:
+Create `~/.config/wlxoverlay/conf.d/timezones.yaml`:
 ```yaml
 timezones:
 - "Europe/Oslo"
