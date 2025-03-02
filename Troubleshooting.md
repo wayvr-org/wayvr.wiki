@@ -15,3 +15,11 @@ Attach this with the other logs that you have.
 ```
 rust-gdb -ex run target/debug/wlx-overlay-s
 ```
+
+# WayVR Server not working on Hybrid Graphics (NVIDIA)
+
+Try starting `wlx-overlay-s` with these environment variables, to force-use NVIDIA GPU:
+
+```EGL_PLATFORM=wayland __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/10_nvidia.json __NV_PRIME_RENDER_OFFLOAD=1```
+
+This could also help with people having difficulties launching the WayVR Dashboard itself.
