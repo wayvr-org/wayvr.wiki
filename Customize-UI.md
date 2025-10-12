@@ -144,7 +144,7 @@ In releases *after* v0.6, `timezone` is a 0-based index, defined by the alternat
 
 Added in releases *after* v0.6.
 
-This shows the friendly name assocated with the alternate timezone with the given index (0-based).
+This shows the friendly name associated with the alternate timezone with the given index (0-based).
 To choose a different set of alternate timezones, see the section [Customize Alternate Timezones](#customize-alternate-timezones).
 ```yaml
   - type: Label
