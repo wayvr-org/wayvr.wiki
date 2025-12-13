@@ -38,6 +38,10 @@ Place custom XML files under `~/.config/wlxoverlay/theme/gui`
 
 The default XML files can be found in [src/assets/gui](https://github.com/galister/wlx-overlay-s/tree/main/wlx-overlay-s/src/assets/gui).
 
+## Basic UI Elements (Wgui)
+
+The available widgets and their attributes are documented at: [wgui/doc/widgets.md](https://github.com/galister/wlx-overlay-s/blob/main/wgui/doc/widgets.md)
+
 ## Custom UI Elements
 
 ### Labels
