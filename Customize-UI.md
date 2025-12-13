@@ -4,7 +4,7 @@
 
 Changing the colors of WlxOverlay-S can be done via the configs.
 
-Create `~/.config/wlxoverlay/conf.d/teme.yaml` as such:
+Create `~/.config/wlxoverlay/conf.d/theme.yaml` as such:
 
 ```yaml
 color_accent: "#008cff"
