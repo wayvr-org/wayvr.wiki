@@ -1,5 +1,13 @@
 # WlxOverlay-S UI Customization
 
+## Single-set mode
+
+Don't like the new sets? Prefer having overlays on the bottom of the watch?
+
+`echo 'single_set_mode: true' > ~/.config/wlxoverlay/conf.d/single_set_mode.yaml`
+
+(Delete the file to undo)
+
 ## Custom colors
 
 Changing the colors of WlxOverlay-S can be done via the configs.
