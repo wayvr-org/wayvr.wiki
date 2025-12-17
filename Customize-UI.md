@@ -45,6 +45,26 @@ cd uidev
 TESTBED=../wlx-overlay-s/src/assets/gui/watch.xml cargo run
 ```
 
+## Adding custom overlay panels
+
+Place the XML file and assets for your custom panel under `~/.config/wlxoverlay/theme/gui`
+
+Make sure that the name you choose doesn't override an existing, built-in overlay: [src/assets/gui](https://github.com/galister/wlx-overlay-s/tree/main/wlx-overlay-s/src/assets/gui)
+
+Add your overlay to the `custom_panels` setting via `conf.d`:
+
+Example for an XML named `my-panel.xml`:
+
+
+```yaml
+# ~/.config/wlxoverlay/conf.d/panels.yaml
+
+custom_panels:
+  - "my-panel"
+```
+
+Your new panel will show up on the overlay list in Edit Mode.
+
 ## Basic UI Elements (Wgui)
 
 The available widgets and their attributes are documented at: [wgui/doc/widgets.md](https://github.com/galister/wlx-overlay-s/blob/main/wgui/doc/widgets.md)
