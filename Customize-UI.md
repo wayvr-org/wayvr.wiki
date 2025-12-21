@@ -1,10 +1,20 @@
 # WlxOverlay-S UI Customization
 
-## Single-set mode
+## Disable Sets
 
-Don't like the new sets? Prefer having overlays on the bottom of the watch?
+Instead of sets, have overlays on the bottom of the watch
+
 
 `echo 'single_set_mode: true' > ~/.config/wlxoverlay/conf.d/single_set_mode.yaml`
+
+(Delete the file to undo)
+
+## Disable Grab Help
+
+Hide the new help overlay that appears while grabbing
+
+
+`echo 'hide_grab_help: true' > ~/.config/wlxoverlay/conf.d/hide_grab_help.yaml`
 
 (Delete the file to undo)
 
