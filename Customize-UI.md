@@ -83,6 +83,30 @@ custom_panels:
 
 Your new panel will show up on the overlay list in Edit Mode.
 
+## WayVRCtl
+
+`wayvrctl` is a CLI tool to interact with WlxOverlay and WayVR.
+
+Install: `cargo install --git https://github.com/galister/wlx-overlay-s.git wayvrctl`
+
+For a full list of commands, see: `wayvrctl --help` and `wayvrctl panel-modify --help`.
+
+Examples:
+```sh
+# Set the text on <label id="mylabel" .. /> from mypanel.xml to "It works!":
+wayvrctl panel-modify mypanel mylabel set-text "It works!"
+
+# Change the image of an <image> element:
+wayvrctl panel-modify mypanel myimage set-image /tmp/album-art.png
+
+# Adjust multiple elements at the same time (more efficient than multiple calls):
+echo '
+panel-modify mypanel now_playing_title set-color "#ff0000"
+panel-modify mypanel now_playing_artist set-color "#00ff00"
+panel-modify mypanel now_playing_album set-color "#0000ff"
+' | wayvrctl batch
+```
+
 ## Basic UI Elements (Wgui)
 
 The available widgets and their attributes are documented at: [wgui/doc/widgets.md](https://github.com/galister/wlx-overlay-s/blob/main/wgui/doc/widgets.md)
