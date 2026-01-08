@@ -65,8 +65,8 @@ Enable this if you want to run Wayland applications inside wlx-overlay-s.
 
 Dependencies:
 - Arch: `wayland libglvnd`
-- Fedora: `wayland-devel mesa-libEGL-devel`
-- Ubuntu: `libwayland-dev libegl-dev`
+- Fedora: `wayland-devel`
+- Ubuntu: `libwayland-dev`
 
 # Execute the build
 
