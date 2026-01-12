@@ -1,4 +1,4 @@
-WlxOverlay-S can be built thicker or thinner, depending on your needs. WlxOverlay-S makes use of Cargo features to allow you to tailor the build to your system. By default, everything is included.
+WayVR can be built thicker or thinner, depending on your needs. WayVR makes use of Cargo features to allow you to tailor the build to your system. By default, everything is included.
 
 Help extend this wiki by providing packages for additional distros!
 
