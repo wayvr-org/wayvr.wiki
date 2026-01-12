@@ -3,9 +3,6 @@ WlxOverlay-S can be built thicker or thinner, depending on your needs. WlxOverla
 Help extend this wiki by providing packages for additional distros!
 
 ## Base dependencies
-Using [Rustup](https://rustup.rs/) is recommended.
-
-Ensure `rustc` is up to date: `rustup update stable`
 
 The following packages are required:
 - Arch: `base-devel cmake libxkbcommon fontconfig dbus alsa-lib python3 wayland`
