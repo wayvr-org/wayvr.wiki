@@ -91,8 +91,8 @@ panel-modify mypanel now_playing_album set-color "#0000ff"
 
 ## Basic UI Elements (Wgui)
 
-The available widgets and their attributes are documented at: [wgui/doc/widgets.md](https://github.com/galister/wlx-overlay-s/blob/main/wgui/doc/widgets.md)
+The available widgets and their attributes are documented at: [wgui/doc/widgets.md](https://github.com/wlx-team/wayvr/blob/main/wgui/doc/widgets.md)
 
-## Custom UI Elements (Wlx)
+## Custom UI Elements (WayVR)
 
-An up-to-date list of custom functions, see [wlx-overlay-s/src/gui/README.md](https://github.com/galister/wlx-overlay-s/blob/main/wlx-overlay-s/src/gui/README.md)
+An up-to-date list of custom functions, see [wayvr/src/gui/README.md](https://github.com/wlx-team/wayvr/blob/main/wayvr/src/gui/README.md)
