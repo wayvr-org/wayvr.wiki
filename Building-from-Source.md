@@ -8,9 +8,9 @@ Using [Rustup](https://rustup.rs/) is recommended.
 Ensure `rustc` is up to date: `rustup update stable`
 
 The following packages are required:
-- Arch: `base-devel cmake libxkbcommon fontconfig dbus alsa-lib python3`
-- Fedora: `cmake libxkbcommon libxkbcommon-devel fontconfig fontconfig-devel dbus dbus-devel alsa-lib alsa-lib-devel python3`
-- Ubuntu: `build-essential pkg-config cmake libstdc++-12-dev libxkbcommon-dev fontconfig libfontconfig-dev libdbus-1-dev libasound2-dev python3`
+- Arch: `base-devel cmake libxkbcommon fontconfig dbus alsa-lib python3 wayland`
+- Fedora: `cmake libxkbcommon libxkbcommon-devel fontconfig fontconfig-devel dbus dbus-devel alsa-lib alsa-lib-devel python3 wayland-devel`
+- Ubuntu: `build-essential pkg-config cmake libstdc++-12-dev libxkbcommon-dev fontconfig libfontconfig-dev libdbus-1-dev libasound2-dev python3 libwayland-dev`
 
 ## Available features
 ### Feature `openvr`
@@ -56,17 +56,9 @@ Dependencies:
 ### Feature `osc`
 Enable this if you want XSO-compatible OSC parameters in VRChat
 
-Supported parameters are explained here: [OSC Parameters](https://github.com/galister/wlx-overlay-s/wiki/OSC-Parameters)
+Supported parameters are explained here: [OSC Parameters](https://github.com/wlx-team/wayvr/wiki/OSC-Parameters)
 
 Dependencies: None
-
-### Feature `wayvr`
-Enable this if you want to run Wayland applications inside wlx-overlay-s.
-
-Dependencies:
-- Arch: `wayland libglvnd`
-- Fedora: `wayland-devel`
-- Ubuntu: `libwayland-dev`
 
 # Execute the build
 
@@ -82,4 +74,4 @@ cargo build --release --no-default-features --features=x11,openvr
 cargo build --release --no-default-features --features=wayland,openxr
 ```
 
-A single executable will be placed at `target/release/wlx-overlay-s`.
+A single executable will be placed at `../target/release/wayvr`.
