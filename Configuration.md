@@ -1,9 +1,9 @@
-The sample configuration file is located at [wlx-overlay-s/src/res/config.yaml](https://github.com/galister/wlx-overlay-s/blob/main/wlx-overlay-s/src/res/config.yaml).
+The sample configuration file is located at [wayvr/src/res/config.yaml](https://github.com/wlx-team/wayvr/blob/main/wayvr/src/res/config.yaml).
 
-Place this file into `~/.config/wlxoverlay/conf.d` in order to make changes:
+Place this file into `~/.config/wayvr/conf.d` in order to make changes:
 
 ```sh
-wget -O ~/.config/wlxoverlay/conf.d/base.yaml https://raw.githubusercontent.com/galister/wlx-overlay-s/refs/heads/main/wlx-overlay-s/src/res/config.yaml
+wget -O ~/.config/wayvr/conf.d/base.yaml https://raw.githubusercontent.com/wlx-team/wayvr/refs/heads/main/wayvr/src/res/config.yaml
 ```
 
 The file is self-documenting, opening and reading it will hopefully answer your questions.

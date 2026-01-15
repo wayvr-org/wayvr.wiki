@@ -42,7 +42,7 @@ Compressonator is a set of open-source graphics utilities by AMD.
 
 Example usage:
 ```bash
-compressonatorcli -nomipmap -fd BC7 ~/Downloads/table_mountain_2_puresky.png ~/.config/wlxoverlay/table_mountain_2.dds
+compressonatorcli -nomipmap -fd BC7 ~/Downloads/table_mountain_2_puresky.png ~/.config/wayvr/table_mountain_2.dds
 ```
 
 ## Convert standard picture to DDS: GIMP

@@ -1,17 +1,17 @@
 ## Check logs
 
-Wlx-S will often show troubleshooting tips in the logs, so it's good to always check them first.
+WayVR will often show troubleshooting tips in the logs, so it's good to always check them first.
 
-By default, Wlx-S logs into `/tmp/wlx.log`. 
+By default, WayVR logs into `/tmp/wayvr.log`. 
 
-Another way is to run Wlx in the terminal with `--replace`. This will stop the Wlx process started by SteamVR/WiVRn and start a new one that can be monitored in the terminal.
+Another way is to run WayVR in the terminal with `--replace`. This will stop the WayVR process started by SteamVR/WiVRn and start a new one that can be monitored in the terminal.
 
 ## Troubleshooting segmentation faults (SIGSEGV)
 
-Run Wlx-S in `rust-gdb` (or even regular `gdb`) to get more info about the segfault.
+Run WayVR in `rust-gdb` (or even regular `gdb`) to get more info about the segfault.
 
 Attach this with the other logs that you have.
 
 ```
-rust-gdb -ex run target/debug/wlx-overlay-s
+rust-gdb -ex run target/debug/wayvr
 ```

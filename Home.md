@@ -1,1 +1,1 @@
-Welcome to the wlx-overlay-s wiki!
+Welcome to the WayVR wiki!

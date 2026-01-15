@@ -1,12 +1,12 @@
-For compatibility, WlxOverlay-S implements all of the OSC parameters from [XSOverlay](https://xsoverlay.vercel.app/OSC) and most from [OVR Toolkit](https://wiki.ovrtoolkit.co.uk/#/OSC), as well as several more for extended functionality.
+For compatibility, WayVR implements all of the OSC parameters from [XSOverlay](https://xsoverlay.vercel.app/OSC) and most from [OVR Toolkit](https://wiki.ovrtoolkit.co.uk/#/OSC), as well as several more for extended functionality.
 
-This requires WlxOverlay-S to be built with the `osc` feature, which is enabled by default.
+This requires WayVR to be built with the `osc` feature, which is enabled by default.
 
 # Configuration
 
-The port used by WlxOverlay-S can be configured with the `osc_out_port` config value:
+The port used by WayVR can be configured with the `osc_out_port` config value:
 ```yaml
-# ~/.config/wlxoverlay/conf.d/osc_out_port.yaml
+# ~/.config/wayvr/conf.d/osc_out_port.yaml
 
 osc_out_port: 9000
 ```
@@ -38,7 +38,7 @@ All of the following parameters are prefixed with `/avatar/parameters/` for use 
 
 ## Tracker Parameters
 
-Tracker parameters dynamically increase in number for as many tracker devices exist. For example, with 3 trackers WlxOverlay-S will send parameters for `tracker1`, `tracker2`, and `tracker3`.
+Tracker parameters dynamically increase in number for as many tracker devices exist. For example, with 3 trackers WayVR will send parameters for `tracker1`, `tracker2`, and `tracker3`.
 
 - `tracker<id>Battery` or `tracker1Battery`, etc (float 0-1): 1-indexed tracker device battery level.
 - `tracker<id>Charging` or `tracker1Charging`, etc (bool): 1-indexed tracker device charging state.
@@ -51,4 +51,4 @@ The following parameters are currently missing for full parity:
 
 ### OVR Toolkit
 - `MediaPlaying` (bool) - Whether the overlay is currently playing media.
-  - WlxOverlay-S does not directly support controlling media playback, however it should be possible to create a button which sends this parameter as an `::OscSend` Button Action alongside a command to play or pause media.
+  - WayVR does not directly support controlling media playback, however it should be possible to create a button which sends this parameter as an `::OscSend` Button Action alongside a command to play or pause media.
