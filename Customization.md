@@ -2,7 +2,7 @@
 
 ## Dashboard settings
 
-The settings panel has many of the settings already. Only use settings files that are not on there.
+The settings panel has many of the settings already. Only use settings files for settings that are not present in the dashboard.
 
 ## Custom colors
 
