@@ -6,7 +6,7 @@ Help extend this wiki by providing packages for additional distros!
 
 The following packages are required:
 - Arch: `base-devel cmake libxkbcommon fontconfig dbus alsa-lib python3 wayland`
-- Fedora: `cmake libxkbcommon libxkbcommon-devel fontconfig fontconfig-devel dbus dbus-devel alsa-lib alsa-lib-devel python3 wayland-devel`
+- Fedora: `cmake libxkbcommon libxkbcommon-devel fontconfig fontconfig-devel dbus dbus-devel alsa-lib alsa-lib-devel libshaderc-devel openssl-devel python3 wayland-devel`
 - Ubuntu: `build-essential pkg-config cmake libstdc++-12-dev libxkbcommon-dev fontconfig libfontconfig-dev libdbus-1-dev libasound2-dev python3 libwayland-dev`
 
 ## Available features
