@@ -76,7 +76,7 @@ custom_panels:
   - "my-panel"
 ```
 
-Your new panel will show up on the overlay list in Edit Mode.
+Your new panel will show up on the overlay list on the next start.
 
 ## WayVRCtl
 
